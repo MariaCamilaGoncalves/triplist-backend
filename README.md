@@ -3,8 +3,7 @@
 API REST para o TripList, aplicativo de planejamento de viagens. Gerencia
 usuários, viagens, dias de roteiro e lugares a visitar.
 
-Este repositório contém o **backend**, consumido pelo
-[triplist (frontend)](#) via `fetch`.
+Este repositório contém o **backend**, consumido pelo triplist (frontend) via `fetch`.
 
 > Projeto acadêmico desenvolvido para a disciplina de Desenvolvimento Web
 > Adaptado a partir da estrutura em camadas do projeto anterior (WishList).
