@@ -1,6 +1,10 @@
 import { DatabaseSync } from 'node:sqlite'
 
-export const db = new DatabaseSync('banco.db')
+// Em produção (Railway), defina DB_PATH apontando para o disco persistente,
+// ex: /data/banco.db — assim os dados não se perdem a cada novo deploy.
+const caminhoDoBanco = process.env.DB_PATH || 'banco.db'
+
+export const db = new DatabaseSync(caminhoDoBanco)
 
 db.exec('PRAGMA foreign_keys = ON;')
 
